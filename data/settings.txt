@@ -1,0 +1,7 @@
+occ=1
+nosym=0
+z=0.25432
+z_nod3=0.25460
+ecw=70
+ecr=840
+kbase=6,6,2

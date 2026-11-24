@@ -1,0 +1,11 @@
+== diag
+c211_uuud    YAKINSAMADI iter=200  min dz2=0.191  E(son)-E(iter 50)=18.04 meV/hucre
+c211_uudd    YAKINSAMADI iter=200  min dz2=0.171  E(son)-E(iter 50)=-24.74 meV/hucre
+c311_uuuuud  YAKINSAMADI iter=200  min dz2=0.333  E(son)-E(iter 50)=11.98 meV/hucre
+== soc
+soc_afm_z        conv E=-976.27870275
+soc_fm_z         conv E=-976.277812
+soc_afm_x        YAKINSAMADI E=-976.18017882
+soc_c211_uuud_z  YAKINSAMADI E=-1952.5709261
+SOC: FM-AFM (z) 6.05963557424218 meV/Fe ; E(AFM,x) - E(AFM,z) None meV/Fe (>0: c kolay eksen)
+SOC k18: FM-AFM (z) None meV/Fe ; min dz2 (SOC, eg-tipi ise ~0): ['0.000', '0.000', '0.000', '0.000', '0.000', '0.000', '0.000', '0.117', '0.001', '0.052']

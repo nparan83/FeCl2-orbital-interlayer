@@ -1,0 +1,7 @@
+# dipsum.py md5 06612ff49dcebf5880a4e0c779a95950; a=3.603 c=17.536 (room T, Wilkinson 1959), mu=4.3
+R=100 A  H_near(FM)=-4279.1 G  H_AFM=-9395.3 G  Lorentz=2541.9 G  H_FM+Lorentz=-1737.2 G
+dE_dip(FM-AFM) = -0.0953 meV/Fe   [sphere only, no Lorentz: -0.0637]
+R=200 A  H_near(FM)=-4247.6 G  H_AFM=-9407.4 G  Lorentz=2541.9 G  H_FM+Lorentz=-1705.8 G
+dE_dip(FM-AFM) = -0.0958 meV/Fe   [sphere only, no Lorentz: -0.0642]
+R=300 A  H_near(FM)=-4235.7 G  H_AFM=-9405.3 G  Lorentz=2541.9 G  H_FM+Lorentz=-1693.8 G
+dE_dip(FM-AFM) = -0.0960 meV/Fe   [sphere only, no Lorentz: -0.0643]

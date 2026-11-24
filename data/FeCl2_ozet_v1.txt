@@ -1,0 +1,128 @@
+== S0
+== orb
+orb0 sym/kontrolsuz E_AFM -976.024407  FM-AFM   0.492 meV/Fe  AFM:split(0.54/0.54) FM:split(0.54/0.54) m=3.68 TS=-3.0e-04
+orb1 sym/occ=1      E_AFM -976.135115  FM-AFM   0.865 meV/Fe  AFM:a1g              FM:a1g              m=3.71 TS=0.0e+00
+orb2 sym/occ=2      E_AFM -976.024407  FM-AFM   0.492 meV/Fe  AFM:split(0.54/0.54) FM:split(0.54/0.54) m=3.68 TS=-3.0e-04
+orb3 sym/occ=3      E_AFM -976.024407  FM-AFM   0.492 meV/Fe  AFM:split(0.54/0.54) FM:split(0.54/0.54) m=3.68 TS=-3.0e-04
+orb4 sym/occ=4      E_AFM NOTCONV      FM-AFM    -    meV/Fe  AFM:split(0.62/0.62) FM:split(0.62/0.62) m=3.67 TS=-
+orb5 sym/occ=5      E_AFM NOTCONV      FM-AFM    -    meV/Fe  AFM:split(0.61/0.61) FM:split(0.62/0.62) m=3.71 TS=-
+SECIM: orb1 (a1g), occ=1 nosym=0 ; E - Emin = 0.000 meV/Fe
+  nosym probe occ=1: conv  E-E_secilen =     0.00 meV/Fe  a1g
+  nosym probe occ=2: conv  E-E_secilen =   -37.37 meV/Fe  eg-type
+  nosym probe occ=3: YAKINSAMADI  E-E_secilen =   -33.64 meV/Fe  eg-type
+  nosym probe occ=4: YAKINSAMADI  E-E_secilen =   680.55 meV/Fe  eg-type
+  nosym probe occ=5: YAKINSAMADI  E-E_secilen =   696.10 meV/Fe  eg-type
+== relax
+Cl z (hex): exp 0.2543 (Wilkinson 1959) | relax PBE+U+D3 0.25432413347251476 | relax PBE+U 0.2545978520725929
+== conv
+e70   FM-AFM    0.8660 meV/Fe
+e90   FM-AFM    0.8640 meV/Fe
+e110  FM-AFM    0.8651 meV/Fe
+k6    FM-AFM    0.8633 meV/Fe
+k12   FM-AFM    0.8640 meV/Fe
+k18   FM-AFM    0.8640 meV/Fe
+SECIM: ecutwfc/ecutrho = 70/840 Ry, k(taban) = 6,6,2 ; FFT taban 70 840 64 64 225 40 40 125
+== chk
+ayar: z=0.25432 occ=1 nosym=0 ecut=70/840 k=6,6,2
+olcusebilir hucre (1x1x2 - 1x1x1, meV/Fe, ~0 olmali): AFM -3.4014646487457816e-05  FM 0.0
+FM-AFM meV/Fe: z_relax 0.8653901108134169 | z_exp 0.2543 0.8662744815679673
+min dz2 agirligi (a1g ise ~1): 1.0000
+### S0 KONTROL OK
+== inter
+U    model   E_flip=E(FM)-E(AFM)[meV/Fe]  6X     Jpp1*S^2  rms    min_dz2  Hc_eq(4.3 muB)[kOe]
+3.0  kolineer       1.1108       1.1108    0.0002  0.0000  1.0000      44.63
+3.0  SOC(z)   eksik/yakinsamayan: ['c111_ud', 'c112_uuud', 'c112_uudd']
+4.0  kolineer       0.8654       0.8654    0.0001  0.0000  1.0000      34.77
+4.0  SOC(z)   eksik/yakinsamayan: ['c112_uuud', 'c112_uudd']
+5.0  kolineer       0.6721       0.6721    0.0001  0.0000  1.0000      27.00
+5.0  SOC(z)   eksik/yakinsamayan: ['c112_uuud', 'c112_uudd']
+6.0  kolineer       0.5206       0.5206    0.0001  0.0000  1.0000      20.91
+6.0  SOC(z)         8.7070       8.7070   -5.0838 71.6116  0.0000     349.82
+== test
+== diag
+c211_uuud    YAKINSAMADI iter=200  min dz2=0.191  E(son)-E(iter 50)=18.04 meV/hucre
+c211_uudd    YAKINSAMADI iter=200  min dz2=0.171  E(son)-E(iter 50)=-24.74 meV/hucre
+c311_uuuuud  YAKINSAMADI iter=200  min dz2=0.333  E(son)-E(iter 50)=11.98 meV/hucre
+== soc
+soc_afm_z        conv E=-976.27870275
+soc_fm_z         conv E=-976.277812
+soc_afm_x        YAKINSAMADI E=-976.18017882
+soc_c211_uuud_z  YAKINSAMADI E=-1952.5709261
+SOC: FM-AFM (z) 6.05963557424218 meV/Fe ; E(AFM,x) - E(AFM,z) None meV/Fe (>0: c kolay eksen)
+SOC k18: FM-AFM (z) None meV/Fe ; min dz2 (SOC, eg-tipi ise ~0): ['0.000', '0.000', '0.000', '0.000', '0.000', '0.000', '0.000', '0.117', '0.001', '0.052']
+== timing (name s nat niter)
+orb1_afm 116 6 20
+orb1_fm 116 6 19
+orb2_afm 130 6 24
+orb2_fm 136 6 25
+orb3_afm 137 6 25
+orb3_fm 134 6 25
+orb4_afm 862 6 150
+orb4_fm 913 6 150
+orb5_afm 914 6 150
+orb5_fm 955 6 150
+orb0_afm 176 6 36
+orb0_fm 162 6 33
+orb1n_afm 523 6 49
+orb2n_afm 1212 6 106
+orb3n_afm 1226 6 120
+orb4n_afm 1115 6 120
+orb5n_afm 1084 6 120
+relax_d3 447 6 38
+relax_nod3 699 6 55
+cv_e90_afm 120 6 21
+cv_e90_fm 109 6 18
+cv_e70_afm 64 6 20
+cv_e70_fm 63 6 19
+cv_e110_afm 173 6 20
+cv_e110_fm 162 6 18
+cv_k6_afm 56 6 20
+cv_k6_fm 56 6 19
+cv_k18_afm 498 6 21
+cv_k18_fm 470 6 19
+chk111_afm 34 6 20
+chk111_fm 34 6 20
+chk112_afm 94 12 22
+chk112_fm 89 12 20
+zexp_afm 34 6 20
+zexp_fm 33 6 19
+c211_uuud 1010 12 200
+c211_uudd 1139 12 200
+c311_uuuuud 2213 18 200
+soc_afm_z 1275 6 174
+soc_fm_z 282 6 40
+soc_afm_x 2121 6 200
+soc_afm_zk 15636 6 200
+soc_fm_zk 1301 6 22
+soc_c211_uuud_z 4178 12 200
+c111_ud 36 6 21
+c111_uu 32 6 18
+c112_uuud 83 12 19
+c112_uudd 91 12 21
+soc_c111_ud 9115 6 500
+soc_c111_uu 451 6 72
+soc_c112_uuud 27137 12 500
+c111_ud 34 6 20
+c111_uu 34 6 20
+c112_uuud 89 12 20
+c112_uudd 91 12 21
+soc_c111_ud 1275 6 174
+soc_c111_uu 282 6 40
+soc_c112_uuud 24052 12 500
+soc_c112_uudd 30559 12 500
+c111_ud 39 6 22
+c111_uu 37 6 22
+c112_uuud 90 12 20
+c112_uudd 95 12 22
+soc_c111_ud 3077 6 91
+soc_c111_uu 185 6 30
+soc_c112_uuud 25803 12 500
+soc_c112_uudd 28229 12 500
+c111_ud 36 6 20
+c111_uu 37 6 22
+c112_uuud 84 12 19
+c112_uudd 85 12 19
+soc_c111_ud 943 6 123
+soc_c111_uu 191 6 30
+soc_c112_uuud 1425 12 85
+soc_c112_uudd 3397 12 157

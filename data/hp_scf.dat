@@ -1,0 +1,2 @@
+U_in=4.50 q1 U(Fe1)=4.4695 U(Fe2)=4.4695 U_out=4.4695 mode=fixed dE(fixed-smear)=0.0000 meV/Fe seed=s_o33
+U_in=4.50 q2 U(Fe1)=4.4819 U(Fe2)=4.4819 U_out=4.4819 mode=fixed dE(fixed-smear)=0.0000 meV/Fe seed=s_o33

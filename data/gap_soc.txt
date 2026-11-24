@@ -1,0 +1,2 @@
+soc_afm_z.out  nk=22  nelec=60  VBM=4.1315  CBM=7.0341  gap=2.903 eV  E_F=6.1322 eV
+soc_fm_z.out  nk=22  nelec=60  VBM=4.1718  CBM=7.0356  gap=2.864 eV  E_F=6.1545 eV
