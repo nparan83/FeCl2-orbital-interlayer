@@ -1,6 +1,8 @@
 # FeCl2 figures for the J. Phys.: Condens. Matter manuscript - Colab, one cell.
 # Reads from Drive (Research/DFT/FeCl2): FeCl2_v1d_sonuc.tar.gz (fecl2_hp_ozet.txt: all collinear runs U = 3-6 eV + U_LR)
 #   and FeCl2_efg_sonuc_v11.tar.gz (efg/efg_sum.txt: GIPAW EFG per solution and U).
+# Fig. 1 also marks the P-P stage 1-2 controls (4.2 K lattice, self-consistent DFT+U+V) from data/stage12_summary.txt
+#   (read from the public GitHub repository when run in Colab).
 # Writes to Research/DFT/FeCl2/figs: fig1_eflip.png/.pdf, fig2_efg.png/.pdf, fig_data.txt (every plotted number).
 # Classes are re-derived from the printed minority-orbital vectors exactly as in the manuscript (Sec. 2): a1g if both Fe
 #   have z2 weight > 0.8; otherwise the family (P or Q) with the larger overlap with any D3d image of the reference orbital,
@@ -65,6 +67,15 @@ for (U, k, mag), (E, n) in runs.items():
     if mag == 'afm' and (U, k, 'fm') in runs: FLIP[(U, k)] = (runs[(U, k, 'fm')][0] - E) / 2 * RY
 for U, e in A1G.items(): FLIP[(U, 'a1g')] = e
 ULR = 4.47
+# stage 1-2 controls for the P-P class (Table 5): data/stage12_summary.txt (scripts/stage12_sum.py)
+try:
+    st = open(find('stage12_summary.txt')).read()
+except AssertionError:
+    import urllib.request
+    st = urllib.request.urlopen('https://raw.githubusercontent.com/nparan83/FeCl2-orbital-interlayer/main/data/stage12_summary.txt').read().decode()
+def stval(name): return float(re.search(r'^' + re.escape(name) + r'\s+([\d.]+)', st, re.M).group(1))
+E42 = stval('4.2 K lattice P-P'); EUV = stval('self-consistent DFT+U+V P-P')
+UUV = float(re.search(r'Fe1-3d Fe1-3d 1 1 ([\d.]+)', st).group(1))
 Us = sorted({u for u, k in FLIP})
 # ---------- EFG ----------
 efg, cur = {}, None
@@ -109,12 +120,14 @@ fig, ax = plt.subplots(figsize=(3.4, 2.8))
 for k in ('a1g', 'PP', 'PQ', 'QQ'):
     xs = [U for U in Us if (U, k) in FLIP]
     ax.plot(xs, [FLIP[(U, k)] for U in xs], '-', color=C[k], lw=1.5, marker=MK[k], ms=5, mec='white', mew=0.8, label=LAB[k])
+ax.plot([ULR], [E42], linestyle='none', marker='s', ms=6, mfc='white', mec=C['PP'], mew=1.4, label='P–P, 4.2 K lattice')
+ax.plot([UUV], [EUV], linestyle='none', marker='*', ms=10, mfc=C['PP'], mec=INK, mew=0.7, label='P–P, DFT+U+V')
 ax.axhline(EXP_FLIP, color=INK, lw=1.0, ls='--'); ax.axhline(EXP_EX, color=INK, lw=1.0, ls=':')
 ax.text(6.0, EXP_FLIP - 0.012, r'$M_sH_c$ (exp.)', ha='right', va='top', fontsize=7.5, color=INK)
 ax.text(6.0, EXP_EX + 0.012, 'exchange part (exp.)', ha='right', va='bottom', fontsize=7.5, color=INK)
-ax.axvline(ULR, color=MUTED, lw=0.8, ls='-.'); ax.text(ULR + 0.04, 1.12, r'$U_{\rm LR}$', fontsize=7.5, color=MUTED, va='top')
+ax.axvline(ULR, color=MUTED, lw=0.8, ls='-.'); ax.text(ULR - 0.04, 0.03, r'$U_{\rm LR}$', fontsize=7.5, color=MUTED, va='bottom', ha='right')
 ax.set_xlabel(r'$U$ (eV)'); ax.set_ylabel(r'$E_{\rm flip}$ (meV/Fe)'); ax.set_xlim(2.85, 6.15); ax.set_ylim(0.0, 1.18)
-axstyle(ax); ax.legend(fontsize=7.5, loc='lower left', ncol=2, handlelength=1.6)
+axstyle(ax); ax.legend(fontsize=6.8, loc='upper right', ncol=2, handlelength=1.4, columnspacing=0.8, borderaxespad=0.2)
 fig.tight_layout()
 for e in ('png', 'pdf'): fig.savefig(os.path.join(FD, 'fig1_eflip.' + e), bbox_inches='tight')
 plt.show()

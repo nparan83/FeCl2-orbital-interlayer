@@ -1,0 +1,29 @@
+d_c0_afm_o11           a1g     -976.11879736
+d_c0_afm_o22           QQ      -976.12330199
+d_c0_afm_o33           PP      -976.12435112
+d_c0_fm_o11            a1g     -976.11868436
+d_c0_fm_o22            PP      -976.12424144
+d_c0_fm_o33            QQ      -976.12319016
+d_u447vUV_afm_o11      a1g     -976.11427260
+d_u447vUV_afm_o22      QQ      -976.11881119
+d_u447vUV_afm_o33      PP      -976.11986330
+d_u447vUV_fm_o11       a1g     -976.11416389
+d_u447vUV_fm_o22       PP      -976.11975772
+d_u447vUV_fm_o33       QQ      -976.11870353
+d_uUVv0_afm_o11        a1g     -976.13200864
+d_uUVv0_afm_o22        PP      -976.13746248
+d_uUVv0_afm_o33        QQ      -976.13636221
+d_uUVv0_fm_o11         a1g     -976.13187547
+d_uUVv0_fm_o22         PP      -976.13733391
+d_uUVv0_fm_o33         QQ      -976.13623114
+E_flip c0       a1g  = 0.7687 meV/Fe
+E_flip c0       PP   = 0.7461 meV/Fe
+E_flip c0       QQ   = 0.7608 meV/Fe
+E_flip uUVv0    a1g  = 0.9059 meV/Fe
+E_flip uUVv0    PP   = 0.8746 meV/Fe
+E_flip uUVv0    QQ   = 0.8916 meV/Fe
+E_flip u447vUV  a1g  = 0.7395 meV/Fe
+E_flip u447vUV  PP   = 0.7182 meV/Fe
+E_flip u447vUV  QQ   = 0.7324 meV/Fe
+ref: DFT+U U_LR (v1d) PP 0.7461 PQ 0.7214 QQ 0.7608 a1g 0.7687; U+V (s2_ozet) PP 0.8436 PQ 0.8138 QQ 0.8601 a1g 0.8737
+U+V card: V Fe1-3d Fe1-3d 1 1 3.8179 | V Fe1-3d Cl-3p 1 6 -0.1429

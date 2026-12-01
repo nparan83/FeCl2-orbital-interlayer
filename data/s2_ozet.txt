@@ -1,0 +1,30 @@
+# FeCl2 stage 2a: self-consistent DFT+U+V (U Fe 3d; V Fe 3d - Cl 3p, six nearest Cl per Fe), P-P AFM, hp.x q 2x2x1
+# reference (DFT+U, U_LR = 4.47, D3): E_flip a1g 0.7687, P-P 0.7461 meV/Fe; experiment, exchange part: 0.360 meV/Fe
+S2/UV/card_0.txt       U(Fe1)=4.470 V=[0.000 0.000 0.000 0.000 0.000 0.000]  U(Fe2)=4.470 V=[0.000 0.000 0.000 0.000 0.000 0.000]
+S2/UV/card_1.txt       U(Fe1)=3.773 V=[-0.151 -0.151 -0.151 -0.151 -0.151 -0.151]  U(Fe2)=3.773 V=[-0.151 -0.151 -0.151 -0.151 -0.151 -0.151]
+S2/UV/card_2.txt       U(Fe1)=3.818 V=[-0.143 -0.143 -0.143 -0.143 -0.143 -0.143]  U(Fe2)=3.818 V=[-0.143 -0.143 -0.143 -0.143 -0.143 -0.143]
+S2/UV/it1/chk.txt: mode=fixed hpscf2=PP-F ov=1.000 dE(fixed-smear)=0.0000 meV/Fe seed=s_o33 PP-F
+    pw.x V table: 24 inter-site pairs, 0 nonzero, range 0.000..0.000 eV
+S2/UV/it2/chk.txt: mode=fixed hpscf2=PP-F ov=1.000 dE(fixed-smear)=0.0000 meV/Fe seed=s_o22 PP-F
+    pw.x V table: 24 inter-site pairs, 24 nonzero, range -0.151..-0.151 eV
+q-convergence (S2/UV/it2): q 2x2x1 U(Fe1)=3.818 V=[-0.143 -0.143 -0.143 -0.143 -0.143 -0.143]  U(Fe2)=3.818 V=[-0.143 -0.143 -0.143 -0.143 -0.143 -0.143]
+                      q 2x2x2 U(Fe1)=3.818 V=[-0.143 -0.143 -0.143 -0.143 -0.143 -0.143]  U(Fe2)=3.818 V=[-0.143 -0.143 -0.143 -0.143 -0.143 -0.143]
+  max |d(U,V)| = 0.0001 eV
+uv_afm_o33 pw.x V table: 24 inter-site pairs, 24 nonzero, range -0.143..-0.143 eV
+uv_afm_o11   a1g    ov=0.000 E=-976.12719886
+uv_afm_o12   nonPP  ov=0.000 E=-976.12994519
+uv_afm_o22   PP     ov=1.000 E=-976.13269053
+uv_afm_o22r  nonPP  ov=0.842 E=-976.13158809
+uv_afm_o23   nonPP  ov=0.841 E=-976.13213798
+uv_afm_o23r  nonPP  ov=0.841 E=-976.13213803
+uv_afm_o33   nonPP  ov=0.842 E=-976.13158809
+uv_fm_o11    a1g    ov=0.000 E=-976.12707043
+uv_fm_o12    nonPP  ov=0.000 E=-976.12981873
+uv_fm_o22    PP     ov=1.000 E=-976.13256652
+uv_fm_o22r   nonPP  ov=0.841 E=-976.13146166
+uv_fm_o23    nonPP  ov=0.841 E=-976.13201835
+uv_fm_o23r   nonPP  ov=0.841 E=-976.13201839
+uv_fm_o33    nonPP  ov=0.841 E=-976.13146165
+E_flip(PP, U+V) = 0.8436 meV/Fe
+E_flip(a1g, U+V) = 0.8737 meV/Fe
+E_flip(nonPP, U+V) = 0.8139 meV/Fe

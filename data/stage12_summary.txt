@@ -1,0 +1,37 @@
+# FeCl2 stage 1-2 controls (Table 5 and section 3.6), E_flip = [E(FM) - E(AFM)]/2 per Fe, meV/Fe; ratio vs 0.360
+# source archives: calc/S1.tar.gz, calc/S2.tar.gz, calc/S2DEC_LT.tar.gz; reference P-P at U_LR (v1d) 0.7461
+U_LR check: P-P AFM  q1  U(Fe1)=4.4722 U(Fe2)=4.4722  [mode=fixed hpscf2=PP dE(fixed-smear)=0.0000 meV/Fe seed=s_o33 PP]
+U_LR check: P-P AFM  qz  U(Fe1)=4.4721 U(Fe2)=4.4721  [mode=fixed hpscf2=PP dE(fixed-smear)=0.0000 meV/Fe seed=s_o33 PP]
+U_LR check: a1g AFM  q1  U(Fe1)=4.4575 U(Fe2)=4.4575  [mode=fixed hpscf2=a1g dE(fixed-smear)=0.0000 meV/Fe seed=s_o11 a1g]
+U_LR check: P-P FM   q1  U(Fe1)=4.4692 U(Fe2)=4.4692  [mode=fixed hpscf2=PP dE(fixed-smear)=0.0000 meV/Fe seed=s_o22 PP]
+Hund J (U 5.37, J 0.9), P-P  E_flip 0.7536  [S1/STR/jP_{afm,fm}.out, class PP]
+Hund J (U 5.37, J 0.9) P-P                       0.7536    +1.0%  ratio 2.09   [S1/STR/jP_*.out]
+Hund J (U 5.37, J 0.9), a1g  E_flip 0.8910  [S1/STR/jA_{afm,fm}.out, class a1g]
+Cl positions relaxed (AFM, fixed cell) P-P       0.7616    +2.1%  ratio 2.12   [rlx_afm last step / r_fm]
+   4.2K lt_afm         PP   -976.12265898
+   4.2K lt_fm          QQ   -976.12144345
+   4.2K lt_fm_o22r     QQ   -976.12144345
+   4.2K lt_fm_o23      PQ   -976.12199418
+   4.2K lt_fm_o33      PP   -976.12253687
+   4.2K lt_fm_o33r     PP   -976.12253687
+4.2 K lattice P-P                                0.8307   +11.3%  ratio 2.31   [S1/STR/lt_*.out]
+U+V final card: V Fe1-3d Fe1-3d 1 1 3.8179 | V Fe1-3d Cl-3p 1 6 -0.1429
+q-check: max |d(U,V)| = 0.0001 eV
+DFT+U+V E_flip PP   0.8436
+self-consistent DFT+U+V P-P                      0.8436   +13.1%  ratio 2.34   [S2/FLIP/uv_*.out]
+DFT+U+V E_flip PQ   0.8139
+DFT+U+V E_flip QQ   0.8601
+DFT+U+V E_flip a1g  0.8737
+DFT+U+V E_flip AP   0.8603
+DFT+U+V orbital energies (AFM): E(P)-E(a1g) -37.36, E(Q)-E(P) 7.50 meV/Fe
+decomposition control U 4.47, V 1e-8   PP   0.7461
+decomposition control U 4.47, V 1e-8   QQ   0.7608
+decomposition control U 4.47, V 1e-8   a1g  0.7687
+decomposition U 3.818, V 0             PP   0.8746
+  U 3.818, V 0 P-P                               0.8746   +17.2%  ratio 2.43   [S2/DEC/d_uUVv0_*.out]
+decomposition U 3.818, V 0             QQ   0.8916
+decomposition U 3.818, V 0             a1g  0.9059
+decomposition U 4.47, V -0.143         PP   0.7182
+  U 4.47, V -0.143 P-P                           0.7182    -3.7%  ratio 2.00   [S2/DEC/d_u447vUV_*.out]
+decomposition U 4.47, V -0.143         QQ   0.7324
+decomposition U 4.47, V -0.143         a1g  0.7395

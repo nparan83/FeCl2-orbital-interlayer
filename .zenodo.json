@@ -1,5 +1,5 @@
 {
-  "title": "Data and code for: Orbital ground state and interlayer coupling of FeCl2 in linear-response DFT+U: the 57Fe quadrupole splitting versus the spin-flip field",
+  "title": "Data and code for: FeCl2 as a test of linear-response DFT+U: the 57Fe quadrupole splitting and the interlayer spin-flip energy",
   "upload_type": "dataset",
   "description": "Quantum ESPRESSO and QE-GIPAW inputs and outputs (calc/), run summaries and derived data (data/), and the scripts that produce every table and figure (scripts/, figures/) for N. Paran, Journal of Physics: Condensed Matter (to be submitted, 2026). README.md maps every table and figure to its data file and script.",
   "creators": [
@@ -10,5 +10,16 @@
     }
   ],
   "license": "mit",
-  "keywords": ["FeCl2", "metamagnet", "DFT+U", "linear-response U", "orbital order", "interlayer exchange", "Mössbauer", "electric field gradient", "GIPAW", "Quantum ESPRESSO"]
+  "keywords": [
+    "FeCl2",
+    "metamagnet",
+    "DFT+U",
+    "DFT+U+V",
+    "linear-response Hubbard parameters",
+    "interlayer exchange",
+    "Mössbauer",
+    "electric field gradient",
+    "GIPAW",
+    "Quantum ESPRESSO"
+  ]
 }

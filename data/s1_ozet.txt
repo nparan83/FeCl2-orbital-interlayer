@@ -1,0 +1,31 @@
+# FeCl2 stage 1 (JPCM review controls). E_flip = [E(FM) - E(AFM)]/2 per Fe (2-Fe cell), meV/Fe.
+# Reference (production, collinear Dudarev, U_LR = 4.47): a1g 0.7687, P-P 0.7461; U = 4: a1g 0.8654, P-P 0.8367; SOC U = 4: 6.0596
+== SOC / noncollinear (symmetric cell unless nsy)
+SOC U=4.47 k6x6x2                  E_flip = -  (afm ok=False fm ok=True) | AFM it=200 -TS=- z2min=0.023 X=-0.570 dEQ(est)=+1.03 | FM it=37 -TS=0.0e+00 z2min=0.023 X=-0.566 dEQ(est)=+1.02 gap=3.086
+   Fe1      1.865    2.446        0.582        1.085      6.245   0.051 0.620 0.391 0.618 0.905 0.998 | 0.910 0.628 0.466 0.657
+   Fe4      1.865    2.446        0.582        1.085      6.245   0.051 0.620 0.391 0.618 0.905 0.998 | 0.910 0.629 0.466 0.657
+SOC U=4 k12x12x2                   E_flip = 6.7618 | AFM it=166 -TS=0.0e+00 z2min=0.024 X=-0.572 dEQ(est)=+1.03 gap=2.903 | FM it=25 -TS=-0.0e+00 z2min=0.024 X=-0.572 dEQ(est)=+1.03 gap=2.864
+   Fe1      1.858    2.443        0.586        1.088      6.258   0.053 0.621 0.392 0.620 0.906 0.997 | 0.911 0.629 0.469 0.659
+   Fe4     -1.858   -2.443       -0.585        1.087      6.257   0.997 0.906 0.620 0.392 0.621 0.053 | 0.659 0.469 0.629 0.911
+   Fe1      1.858    2.443        0.585        1.088      6.257   0.053 0.621 0.391 0.620 0.906 0.997 | 0.911 0.629 0.469 0.659
+   Fe4      1.858    2.444        0.586        1.088      6.258   0.053 0.621 0.391 0.620 0.906 0.997 | 0.911 0.629 0.469 0.659
+noncollinear NO SOC U=4 (scalar PAW) E_flip = -  (afm ok=False fm ok=True) | AFM it=200 -TS=- z2min=0.026 X=-0.024 dEQ(est)=+0.11 | FM it=39 -TS=-5.7e-04 z2min=0.026 X=-0.026 dEQ(est)=+0.11 gap=-0.584
+SOC U=4 nosym                      E_flip = -  (afm ok=False fm ok=False) | AFM it=200 -TS=- z2min=0.024 X=-0.573 dEQ(est)=+1.03 | FM it=200 -TS=- z2min=0.024 X=-0.571 dEQ(est)=+1.03
+== collinear structure / Hund J at U_LR (D3)
+P-P, 4.2 K lattice                   E_flip = 8.2691  class AFM PP / FM nonPP  -TS 0.0/0.0   <-- SINIF FARKLI, E_flip gecersiz
+P-P, positions relaxed in P-P AFM    E_flip = -8.3013  class AFM nonPP / FM PP  -TS 0.0/0.0   <-- SINIF FARKLI, E_flip gecersiz
+P-P, Liechtenstein U=5.37 J=0.9      E_flip = 0.7536  class AFM PP / FM PP  -TS -0.0/-0.0
+a1g, Liechtenstein U=5.37 J=0.9      E_flip = 0.8910  class AFM a1g / FM a1g  -TS 0.0/0.0
+relax P-P AFM: steps 11, total force first/last 0.005848 / 0.000056 Ry/bohr; E_relax - E_start = -0.91 meV/Fe
+   ATOMIC_POSITIONS (crystal)
+   Fe1          -0.0000000005        0.0000000011        0.0000000006
+   Cl            0.4892023311        0.7446011829        0.3806975195
+   Cl            0.5107976696        0.2553988254        0.6193024803
+   Fe2          -0.0000000010       -0.0000000180        0.5000000001
+   Cl            0.4892020088        0.7446010231        0.8806977647
+   Cl            0.5107979919        0.2553989855        0.1193022347
+== linear-response U at U_in = 4.47 (hp.x, find_atpert = 4)
+P-P AFM  q1  U(Fe1)=4.4722 U(Fe2)=4.4722  [mode=fixed hpscf2=PP dE(fixed-smear)=0.0000 meV/Fe seed=s_o33 PP]
+P-P AFM  qz  U(Fe1)=4.4721 U(Fe2)=4.4721  [mode=fixed hpscf2=PP dE(fixed-smear)=0.0000 meV/Fe seed=s_o33 PP]
+a1g AFM  q1  U(Fe1)=4.4575 U(Fe2)=4.4575  [mode=fixed hpscf2=a1g dE(fixed-smear)=0.0000 meV/Fe seed=s_o11 a1g]
+P-P FM   q1  U(Fe1)=4.4692 U(Fe2)=4.4692  [mode=fixed hpscf2=PP dE(fixed-smear)=0.0000 meV/Fe seed=s_o22 PP]

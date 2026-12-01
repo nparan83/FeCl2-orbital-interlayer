@@ -1,0 +1,2 @@
+a=3.603 c=17.536 mu=4.30 muB: v_Fe=65.716 A^3, 4piM=7.626 kOe, dE_dip=-0.0949 meV/Fe, E_ex=0.264-dE=0.3589 meV/Fe
+a=3.583 c=17.445 mu=4.30 muB: v_Fe=64.651 A^3, 4piM=7.751 kOe, dE_dip=-0.0965 meV/Fe, E_ex=0.264-dE=0.3605 meV/Fe
