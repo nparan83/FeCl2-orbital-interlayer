@@ -1,7 +1,7 @@
 95920b86a422defed4dd996e6b63013a  ./.gitignore
 81a6e68d3fb6717358531f7327de257f  ./.zenodo.json
 568b81f05b145bade0688bb31f8bc4d0  ./LICENSE
-05c6ea10031b7883027ebc8a6f532a7e  ./README.md
+19de92e766dc246d22f23ce866654df9  ./README.md
 2d17c1b1e166cf8cc659612750faf1dd  ./calc/EG.tar.gz
 812abbb79fdf197f2ef9063c3181c02a  ./calc/HP.tar.gz
 e550be6144c1120131a5d62a54eefa54  ./calc/S0.tar.gz
@@ -20,6 +20,7 @@ a427924ce2aa054e507c627fd824234b  ./calc/U3.0.tar.gz
 7c0ed431f5c8deea10791df6c5da222e  ./data/S0_ozet.txt
 8f8e48ce17ecdb5cf9fd6060361f57f6  ./data/dipole_continuum.txt
 5f84a8bc4f836a7c934fc704448fbb84  ./data/dipsum_out.txt
+e2631c5216f499af2e783cbd34c68d59  ./data/efg_occ_calib_out.txt
 fb04b2c427515d6b2963960a1b681c3a  ./data/efg_sum.txt
 e2e7a7ea8b23e821d8f2c9228506f365  ./data/fecl2_eg_ozet.txt
 2597acde55a8ee27eceff4bd06d2545b  ./data/fecl2_hp_ozet.txt
